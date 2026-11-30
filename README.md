@@ -24,4 +24,4 @@ Estudiante de **Ingeniería de Sistemas en la Universidad de Antioquia** (Antioq
 
 ## Contacto
 
-[LinkedIn](https://www.linkedin.com/in/jose-david-mesa-27ba59141/)
+[LinkedIn](https://www.linkedin.com/in/josedavidmesa/)
