@@ -7,7 +7,7 @@ Estudiante de **Ingeniería de Sistemas en la Universidad de Antioquia** (Antioq
 - 📊 **Datos:** Python · pandas · scikit-learn · LightGBM
 - 🚀 **Despliegue:** Vercel · Render · Supabase · IIS · GitHub Actions
 - 🧭 **Equipo:** arquitectura de software (ADR, C4) · Scrum (Azure DevOps)
-- 🌎 Abierto a oportunidades remotas · Inglés B2
+- 🌎 Abierto a oportunidades remotas · Inglés B2 certificado (Aptis)
 
 ## Proyectos destacados
 
